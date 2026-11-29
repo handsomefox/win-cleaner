@@ -15,6 +15,10 @@ updates:
           - egui
           - egui_extras
           - "egui-*"
+    ignore:
+      # The app-internals crates, which all five apps move to a new tag together by hand.
+      # While the cooldown hides a new tag, Dependabot tries to move them back to an older one.
+      - dependency-name: "app-*"
 
   - package-ecosystem: github-actions
     directory: /

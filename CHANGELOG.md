@@ -2,6 +2,13 @@
 
 Releases before 1.0.9 are listed on the [releases page](https://github.com/handsomefox/win-cleaner/releases).
 
+## 1.5.1
+
+- Update the libraries that open file dialogs, list folders, handle dates, unpack app updates, and
+  read web addresses, along with smaller dependencies. The web address library update clears a
+  security advisory, RUSTSEC-2026-0592.
+- Build with Rust 1.100.1.
+
 ## 1.5.0
 
 - Opening Windows Cleaner while it is already open brings the open window to the front instead of

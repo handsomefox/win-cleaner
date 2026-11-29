@@ -1,7 +1,7 @@
 use std::fs;
 use std::path::{Path, PathBuf};
 
-use jiff::{Timestamp, Zoned};
+use jiff::{Timestamp, ZonedDateTime};
 use serde::{Deserialize, Serialize};
 
 use crate::error::StatsError;
@@ -208,7 +208,9 @@ pub fn write_stats(dir: &Path, result: &mut ExecResult) -> Result<PathBuf, Stats
     })?;
     result.schema_version = STATS_SCHEMA_VERSION;
 
-    let local: Zoned = result.finished_at.to_zoned(jiff::tz::TimeZone::system());
+    let local: ZonedDateTime = result
+        .finished_at
+        .to_zoned_datetime(jiff::tz::TimeZone::system());
     let millis = result.finished_at.as_millisecond().rem_euclid(1000);
     let name = format!("{}-{millis:03}.json", local.strftime("%Y%m%d-%H%M%S"));
     let path = dir.join(name);

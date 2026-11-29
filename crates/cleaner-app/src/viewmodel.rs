@@ -2,7 +2,7 @@
 //! Everything here is unit-tested without a GUI.
 
 use cleaner_core::{EMPTY_FOLDERS_APP, ExecResult, Group, Plan};
-use jiff::{Timestamp, Zoned};
+use jiff::{Timestamp, ZonedDateTime};
 
 use crate::strings::UiText;
 
@@ -586,8 +586,8 @@ pub(crate) fn format_timestamp_long(timestamp: Timestamp) -> String {
         .to_string()
 }
 
-fn to_local(timestamp: Timestamp) -> Zoned {
-    timestamp.to_zoned(jiff::tz::TimeZone::system())
+fn to_local(timestamp: Timestamp) -> ZonedDateTime {
+    timestamp.to_zoned_datetime(jiff::tz::TimeZone::system())
 }
 
 /// Aggregate history totals: bytes freed overall and within the last 7 and 30

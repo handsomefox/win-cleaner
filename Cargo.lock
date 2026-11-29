@@ -68,8 +68,8 @@ checksum = "fc7eb209b1518d6bb87b283c20095f5228ecda460da70b44f0802523dea6da04"
 
 [[package]]
 name = "app-diagnostics"
-version = "0.3.0"
-source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.0#76a167550b71ed803aa43c072995b48422cdf471"
+version = "0.3.1"
+source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.1#ff3844c0f1765e40a4a387984d90e40c5db8463b"
 dependencies = [
  "jiff",
  "tracing",
@@ -78,8 +78,8 @@ dependencies = [
 
 [[package]]
 name = "app-elevation"
-version = "0.3.0"
-source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.0#76a167550b71ed803aa43c072995b48422cdf471"
+version = "0.3.1"
+source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.1#ff3844c0f1765e40a4a387984d90e40c5db8463b"
 dependencies = [
  "thiserror 2.0.21",
  "windows-sys 0.61.2",
@@ -87,8 +87,8 @@ dependencies = [
 
 [[package]]
 name = "app-folders"
-version = "0.3.0"
-source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.0#76a167550b71ed803aa43c072995b48422cdf471"
+version = "0.3.1"
+source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.1#ff3844c0f1765e40a4a387984d90e40c5db8463b"
 dependencies = [
  "tracing",
  "windows-sys 0.61.2",
@@ -96,8 +96,8 @@ dependencies = [
 
 [[package]]
 name = "app-instance"
-version = "0.3.0"
-source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.0#76a167550b71ed803aa43c072995b48422cdf471"
+version = "0.3.1"
+source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.1#ff3844c0f1765e40a4a387984d90e40c5db8463b"
 dependencies = [
  "thiserror 2.0.21",
  "tracing",
@@ -106,21 +106,21 @@ dependencies = [
 
 [[package]]
 name = "app-paths"
-version = "0.3.0"
-source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.0#76a167550b71ed803aa43c072995b48422cdf471"
+version = "0.3.1"
+source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.1#ff3844c0f1765e40a4a387984d90e40c5db8463b"
 
 [[package]]
 name = "app-process"
-version = "0.3.0"
-source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.0#76a167550b71ed803aa43c072995b48422cdf471"
+version = "0.3.1"
+source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.1#ff3844c0f1765e40a4a387984d90e40c5db8463b"
 dependencies = [
  "windows-sys 0.61.2",
 ]
 
 [[package]]
 name = "app-update"
-version = "0.3.0"
-source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.0#76a167550b71ed803aa43c072995b48422cdf471"
+version = "0.3.1"
+source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.1#ff3844c0f1765e40a4a387984d90e40c5db8463b"
 dependencies = [
  "app-instance",
  "flate2",
@@ -136,8 +136,8 @@ dependencies = [
 
 [[package]]
 name = "app-update-ui"
-version = "0.3.0"
-source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.0#76a167550b71ed803aa43c072995b48422cdf471"
+version = "0.3.1"
+source = "git+https://github.com/handsomefox/app-internals?tag=v0.3.1#ff3844c0f1765e40a4a387984d90e40c5db8463b"
 dependencies = [
  "app-update",
  "egui",
@@ -574,37 +574,6 @@ name = "cursor-icon"
 version = "1.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f27ae1dd37df86211c42e150270f82743308803d90a6f6e6651cd730d5e1732f"
-
-[[package]]
-name = "defmt"
-version = "1.1.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e2953bfe4f93bbd20cc71198842756f77d161884c99ebbabc41d80231ded88d1"
-dependencies = [
- "bitflags 1.3.2",
- "defmt-macros",
-]
-
-[[package]]
-name = "defmt-macros"
-version = "1.1.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bad9c72e7ca2137e0dc3813245a0d282fd6daad32fd800af018306a9169b5fe8"
-dependencies = [
- "defmt-parser",
- "proc-macro2",
- "quote",
- "syn 2.0.119",
-]
-
-[[package]]
-name = "defmt-parser"
-version = "1.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "10d60334b3b2e7c9d91ef8150abfb6fa4c1c39ebbcf4a81c2e346aad939fee3e"
-dependencies = [
- "thiserror 2.0.21",
-]
 
 [[package]]
 name = "digest"
@@ -1544,11 +1513,10 @@ checksum = "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
 
 [[package]]
 name = "jiff"
-version = "0.2.38"
+version = "1.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b2b005715dcbeb0089a3c0dab99f2ff1cc3b2525323552703d648585d342a383"
+checksum = "c5e77cbfb9fff4798e283c2d69dff39fc2c45e7da017e5ce95b654e46ea41236"
 dependencies = [
- "defmt",
  "jiff-core",
  "jiff-static",
  "jiff-tzdb-platform",
@@ -1561,36 +1529,36 @@ dependencies = [
 
 [[package]]
 name = "jiff-core"
-version = "0.1.0"
+version = "1.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7feca88439efe53da3754500c1851dedf3cb36c524dd5cf8225cc0794de95d09"
+checksum = "b6b46a105a9874634dd96231021526bf24ca04955a5998c59a9c7666e634b7b8"
 dependencies = [
- "defmt",
+ "log",
 ]
 
 [[package]]
 name = "jiff-static"
-version = "0.2.38"
+version = "1.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2cc9817253cf7c7ee4684451bd327e88d6f3658014e54a29198625590650695c"
+checksum = "e9067a0b23e5be3147d56b2dcf652b18e6b1364caca93fb157653b6fbcab23a9"
 dependencies = [
  "jiff-core",
  "proc-macro2",
  "quote",
- "syn 2.0.119",
+ "syn 3.0.3",
 ]
 
 [[package]]
 name = "jiff-tzdb"
-version = "0.1.8"
+version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "142bd39932ad231f10513df9ab62661fead8719872150b7ad02a2df79f4e141e"
+checksum = "12e71a1b68a875a44a33bb7a1dd84392cb77145a3367a552a3cfe6a4f5cf3afc"
 
 [[package]]
 name = "jiff-tzdb-platform"
-version = "0.1.3"
+version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "875a5a69ac2bab1a891711cf5eccbec1ce0341ea805560dcd90b7a2e925132e8"
+checksum = "dc65b284afcfa8f6cf189c7274c805505314a7ab975c60e1f548bff56525420e"
 dependencies = [
  "jiff-tzdb",
 ]

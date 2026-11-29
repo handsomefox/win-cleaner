@@ -283,7 +283,7 @@ fn format_modified(modified: Option<std::time::SystemTime>) -> String {
     modified
         .and_then(|time| jiff::Timestamp::try_from(time).ok())
         .map_or_default(|time| {
-            time.to_zoned(jiff::tz::TimeZone::system())
+            time.to_zoned_datetime(jiff::tz::TimeZone::system())
                 .strftime("%Y-%m-%d %H:%M")
                 .to_string()
         })

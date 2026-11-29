@@ -21,4 +21,4 @@ jobs:
     name: CI
     permissions:
       contents: read
-    uses: handsomefox/app-workflows/.github/workflows/ci.yml@9a1d43d14b0f83c6988568432a81be7104fc976f # v0.2.0
+    uses: handsomefox/app-workflows/.github/workflows/ci.yml@d93c7c0b7ea35383380441a0db8b19f82c74970d # v0.2.1

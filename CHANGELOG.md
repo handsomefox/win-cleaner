@@ -2,6 +2,10 @@
 
 Releases before 1.0.9 are listed on the [releases page](https://github.com/handsomefox/win-cleaner/releases).
 
+## 1.5.2
+
+- Update the library that handles dates.
+
 ## 1.5.1
 
 - Update the libraries that open file dialogs, list folders, handle dates, unpack app updates, and

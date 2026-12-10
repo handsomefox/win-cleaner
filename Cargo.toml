@@ -23,8 +23,8 @@ app-process = { git = "https://github.com/handsomefox/app-internals", tag = "v0.
 app-update = { git = "https://github.com/handsomefox/app-internals", tag = "v0.3.1", version = "=0.3.1" }
 app-update-ui = { git = "https://github.com/handsomefox/app-internals", tag = "v0.3.1", version = "=0.3.1" }
 crossbeam-channel = "=0.5.17"
-eframe = { version = "=0.37.0", default-features = false, features = ["clipboard", "default_fonts", "glow", "links", "persistence", "x11"] }
-egui_extras = { version = "=0.37.0", features = ["image"] }
+eframe = { version = "=0.38.0", default-features = false, features = ["clipboard", "default_fonts", "glow", "links", "persistence", "x11"] }
+egui_extras = { version = "=0.38.0", features = ["image"] }
 image = { version = "=0.25.10", default-features = false, features = ["png"] }
 jiff = { version = "=1.0.3", features = ["serde"] }
 serde = { version = "=1.0.229", features = ["derive"] }

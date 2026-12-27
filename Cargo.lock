@@ -365,7 +365,7 @@ dependencies = [
 
 [[package]]
 name = "cleaner-app"
-version = "1.5.2"
+version = "1.5.3"
 dependencies = [
  "app-diagnostics",
  "app-folders",
@@ -391,7 +391,7 @@ dependencies = [
 
 [[package]]
 name = "cleaner-catalog"
-version = "1.5.2"
+version = "1.5.3"
 dependencies = [
  "cleaner-core",
  "tempfile",
@@ -399,7 +399,7 @@ dependencies = [
 
 [[package]]
 name = "cleaner-core"
-version = "1.5.2"
+version = "1.5.3"
 dependencies = [
  "app-paths",
  "jiff",
@@ -412,7 +412,7 @@ dependencies = [
 
 [[package]]
 name = "cleaner-platform"
-version = "1.5.2"
+version = "1.5.3"
 dependencies = [
  "app-elevation",
  "app-folders",

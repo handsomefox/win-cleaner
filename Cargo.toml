@@ -33,7 +33,7 @@ serde_json = "=1.0.157"
 # would need a GUI backend, and the app ships for Windows alone.
 rfd = { version = "=0.18.0", default-features = false }
 tempfile = "=3.27.0"
-thiserror = "=2.0.21"
+thiserror = "=2.0.24"
 tracing = "=0.1.45"
 walkdir = "=2.5.1"
 

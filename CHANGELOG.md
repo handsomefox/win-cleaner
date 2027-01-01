@@ -2,6 +2,13 @@
 
 Releases before 1.0.9 are listed on the [releases page](https://github.com/handsomefox/win-cleaner/releases).
 
+## 1.5.4
+
+- Use the app's Windows manifest, which earlier builds stored under a name that Windows ignores. It
+  lets the app open paths longer than 260 characters on systems that allow them.
+- Update the libraries that draw the window, list folders, and call Windows, along with smaller
+  dependencies. A folder that is swapped for a link while the app scans it is no longer followed.
+
 ## 1.5.3
 
 - Update the libraries that read JSON, handle dates, and call Windows, along with smaller

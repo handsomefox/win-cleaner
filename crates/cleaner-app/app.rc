@@ -3,7 +3,9 @@
 #include <winver.h>
 
 1 ICON "@ICON@"
-1 RT_MANIFEST "@MANIFEST@"
+// 24 is RT_MANIFEST, which winver.h does not define. An unknown name here compiles, but
+// Windows then ignores the manifest.
+1 24 "@MANIFEST@"
 
 1 VERSIONINFO
 FILEVERSION @VERSION_NUMBER@

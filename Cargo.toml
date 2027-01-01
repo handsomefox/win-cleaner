@@ -14,17 +14,17 @@ license = "MIT"
 repository = "https://github.com/handsomefox/win-cleaner"
 
 [workspace.dependencies]
-app-diagnostics = { git = "https://github.com/handsomefox/app-internals", tag = "v0.3.1", version = "=0.3.1" }
-app-elevation = { git = "https://github.com/handsomefox/app-internals", tag = "v0.3.1", version = "=0.3.1" }
-app-folders = { git = "https://github.com/handsomefox/app-internals", tag = "v0.3.1", version = "=0.3.1" }
-app-instance = { git = "https://github.com/handsomefox/app-internals", tag = "v0.3.1", version = "=0.3.1" }
-app-paths = { git = "https://github.com/handsomefox/app-internals", tag = "v0.3.1", version = "=0.3.1" }
-app-process = { git = "https://github.com/handsomefox/app-internals", tag = "v0.3.1", version = "=0.3.1" }
-app-update = { git = "https://github.com/handsomefox/app-internals", tag = "v0.3.1", version = "=0.3.1" }
-app-update-ui = { git = "https://github.com/handsomefox/app-internals", tag = "v0.3.1", version = "=0.3.1" }
+app-diagnostics = { git = "https://github.com/handsomefox/app-internals", tag = "v0.5.0", version = "=0.5.0" }
+app-elevation = { git = "https://github.com/handsomefox/app-internals", tag = "v0.5.0", version = "=0.5.0" }
+app-folders = { git = "https://github.com/handsomefox/app-internals", tag = "v0.5.0", version = "=0.5.0" }
+app-instance = { git = "https://github.com/handsomefox/app-internals", tag = "v0.5.0", version = "=0.5.0" }
+app-paths = { git = "https://github.com/handsomefox/app-internals", tag = "v0.5.0", version = "=0.5.0" }
+app-process = { git = "https://github.com/handsomefox/app-internals", tag = "v0.5.0", version = "=0.5.0" }
+app-update = { git = "https://github.com/handsomefox/app-internals", tag = "v0.5.0", version = "=0.5.0" }
+app-update-ui = { git = "https://github.com/handsomefox/app-internals", tag = "v0.5.0", version = "=0.5.0" }
 crossbeam-channel = "=0.5.17"
-eframe = { version = "=0.37.0", default-features = false, features = ["clipboard", "default_fonts", "glow", "links", "persistence", "x11"] }
-egui_extras = { version = "=0.37.0", features = ["image"] }
+eframe = { version = "=0.38.1", default-features = false, features = ["clipboard", "default_fonts", "glow", "links", "persistence", "x11"] }
+egui_extras = { version = "=0.38.1", features = ["image"] }
 image = { version = "=0.25.10", default-features = false, features = ["png"] }
 jiff = { version = "=1.1.1", features = ["serde"] }
 serde = { version = "=1.0.230", features = ["derive"] }
@@ -33,9 +33,9 @@ serde_json = "=1.0.157"
 # would need a GUI backend, and the app ships for Windows alone.
 rfd = { version = "=0.18.0", default-features = false }
 tempfile = "=3.27.0"
-thiserror = "=2.0.21"
+thiserror = "=2.0.24"
 tracing = "=0.1.45"
-walkdir = "=2.5.1"
+walkdir = "=3.1.1"
 
 [profile.release]
 lto = "thin"

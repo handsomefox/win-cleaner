@@ -10,7 +10,7 @@ use std::time::SystemTime;
 use crate::plan::{Group, Plan, ProgressUpdate, Target};
 use crate::roots::Roots;
 use crate::rules::{Rules, Walk, plan_paths};
-use crate::safety::{is_link, is_reparse_point, is_safe_path, normalized_key};
+use crate::safety::{is_link, is_safe_path, normalized_key};
 use crate::versions::superseded;
 
 /// Builds the cleanup plan: resolves catalog paths and globs, applies the
@@ -227,12 +227,29 @@ pub(crate) fn dir_size(path: &Path) -> std::io::Result<u64> {
             continue;
         }
         if let Ok(metadata) = entry.metadata()
-            && !is_reparse_point(&metadata)
+            && !is_entry_reparse_point(&metadata)
         {
             total += metadata.len();
         }
     }
     Ok(total)
+}
+
+/// [`is_reparse_point`](crate::safety::is_reparse_point) for the metadata that
+/// walkdir returns, which is a type of its own. Reading the metadata again
+/// through `std::fs` would open every file on Windows.
+fn is_entry_reparse_point(metadata: &walkdir::Metadata) -> bool {
+    #[cfg(windows)]
+    {
+        use walkdir::os::windows::MetadataExt as _;
+        const FILE_ATTRIBUTE_REPARSE_POINT: u32 = 0x0400;
+        metadata.file_attributes() & FILE_ATTRIBUTE_REPARSE_POINT != 0
+    }
+    #[cfg(not(windows))]
+    {
+        let _ = metadata;
+        false
+    }
 }
 
 #[cfg(test)]
